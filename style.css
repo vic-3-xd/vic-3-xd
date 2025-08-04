@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+a{
+    color: rgb(12, 12, 240);
+    text-decoration: none;
+}
+button{
+    background-color: cornflowerblue;
+    color: white;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+}
+section{
+    flex: 2;
+    background-color: rgb(255, 255, 255);
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+aside{
+    flex: 1;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Tarjeta de perfil */
+
+
+/* Tarjeta de Usuario */
+
+.card {
+    width: 100%;
+    height: max-content;
+    padding: 0px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: rgb(206, 206, 206);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card h1 {
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+.card_body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    border-radius: 0px 0px 10px 10px;
+    padding: 15px;
+    gap: 10px;
+
+}
+
+.card_header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card .card_header {
+    background-color: rgb(14, 161, 229);
+    height: 100px;
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.card-education {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: whitesmoke;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 15px;
+    width: 100%;
+}
+
+
+.card-education {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: whitesmoke;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 15px;
+    width: 100%;
+}
+/* IMAGEN */
+
+
+.card_header .card_img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: whitesmoke;
+    border-radius: 50%;
+    width: max-content;
+    height: max-content;
+    position: relative;
+    top: 40px;
+    /* Adjust as needed */
+    z-index: 10;
+
+
+}
+
+.card_header img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    z-index: 10;
+}
+a[href*="github"] {
+    color: blue !important;
+    text-decoration: none;
+}
+a[href*="tiktok"] {
+    color: blue !important;
+    text-decoration: none;
+
+}
+
+
+.card-1 {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.card-conexiones {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 320px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn-ver {
+    background: #fff;
+    color: #3498db;
+    border: 1px solid #3498db;
+    border-radius: 6px;
+    padding: 3px 12px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.solicitudes-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.solicitudes-lista li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    padding: 8px 0;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    background: #eee;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.acciones {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+}
+
+.aceptar {
+    color: #27ae60;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.rechazar {
+    color: #e74c3c;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+.card-conexiones:first-of-type {
+    margin-top: 40px; /* Ajusta el valor para bajar el cuadro */ }
